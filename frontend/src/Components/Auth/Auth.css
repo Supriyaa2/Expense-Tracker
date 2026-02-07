@@ -1,0 +1,7 @@
+/* simple styles used by login/signup */
+.password-area { position: relative; }
+.password-area input { padding-right: 44px; }
+.eye { position: absolute; right: 10px; top: 10px; cursor:pointer; }
+.primary-btn { background:#4e7fff; color:#fff; border:none; padding:10px; border-radius:8px; width:100%; }
+.error { background:#ffecec; color:#a00; padding:8px; border-radius:6px; margin-top:10px; }
+.success { background:#e6ffea; color:#066a00; padding:8px; border-radius:6px; margin-top:10px; }
